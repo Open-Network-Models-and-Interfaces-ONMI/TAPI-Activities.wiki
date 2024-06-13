@@ -13,7 +13,7 @@
 
 - TAPI is defined in open-source environment.
 
-### The ecosystem:
+### The Ecosystem:
 
 - TAPI and TMF
   + Leveraging 20 years of experience in developing standard management interfaces, mainly in TMF for MTNM/MTOSI (aka TMF 814)
@@ -30,7 +30,7 @@
 - TAPI and OIF
 - TAPI has been successfully adopted by 2016, 2018 and 2020 OIF Interops
 
-### The  Federation of Standard Models in Open-Source Environment:
+### The Federation of Standard Models in Open-Source Environment:
 
 ![](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/TAPI-Intro_slide1.jpg)
 
@@ -42,9 +42,20 @@ The Transport API abstracts a common set of control plane functions such as Netw
 
 ![](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/TAPI-Intro_slide2.jpg)
 
+### The TAPI Repositiories:
 
-- To participate in the project please join the mailing list and participate in meetings:
-  - Mailing list: transport-api@opennetworking.org
-  - Meetings: Tuesday 9:00 AM US Eastern (Daylight) Time. Duration two hours.
-  - [Zoom]( https://zoom-lfx.platform.linuxfoundation.org/meetings/onmi-project)
-  - Co-leaders: [Andrea Mazzini](andrea.mazzini@nokia.com), [Nigel Davis](ndavis@ciena.com)
+- [The code (UML, YANG, OAS)](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI)
+
+- [The documentation](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation)
+
+- [The contributions for discussions](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities)
+
+- [The wiki (meeting minutes and items under discussion)](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki)
+
+### Participate!
+
+To participate in the project please join the mailing list and participate in meetings:
+- Mailing list: transport-api@opennetworking.org
+- Meetings: Tuesday 9:00 AM US Eastern (Daylight) Time. Duration two hours.
+  + [Zoom]( https://zoom-lfx.platform.linuxfoundation.org/meetings/onmi-project)
+- Co-leaders: [Andrea Mazzini](andrea.mazzini@nokia.com), [Nigel Davis](ndavis@ciena.com)
