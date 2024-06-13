@@ -28,7 +28,7 @@
   + TAPI has been extended by all MEF Network Resource Models
   + TAPI has been enhanced by MEF feedbacks
 - TAPI and OIF
-- TAPI has been successfully adopted by 2016, 2018 and 2020 OIF Interops
+  + TAPI has been successfully adopted by 2016, 2018 and 2020 OIF Interops
 
 ### The Federation of Standard Models in Open-Source Environment:
 
@@ -42,7 +42,7 @@ The Transport API abstracts a common set of control plane functions such as Netw
 
 ![](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/TAPI-Intro_slide2.jpg)
 
-### The TAPI Repositiories:
+### The TAPI Repositories:
 
 - [The code (UML, YANG, OAS)](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI)
 
