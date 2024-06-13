@@ -30,11 +30,15 @@ The ecosystem:
 - TAPI and OIF
 - TAPI has been successfully adopted by 2016, 2018 and 2020 OIF Interops
 
+**The  Federation of Standard Models in Open-Source Environment:**
+
 ![](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/TAPI-Intro_slide1.jpg)
 
 The Transport API abstracts a common set of control plane functions such   as   Network   Topology, Connectivity   Requests,  Path   Computation, OAM, and Network Virtualization to a set of Service interfaces. It also includes support for the following technology-specific interface profiles for Carrier Ethernet (L2), Optical Transport Network (OTN) framework (L1-ODU) and Photonic Media (L0-WDM).
 
 ![](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/TAPI-Intro_slide3.jpg)
+
+**The TAPI releases:**
 
 ![](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/TAPI-Intro_slide2.jpg)
 
