@@ -33,7 +33,7 @@ So far the last year of all minutes, plans , track of contributions seem lost.
 Nigel has investigated with Arturo whether TIP may (temporarily) host our work. Option postponed because TIP is going to change platform, with December scheduled as blackout month.
 
 Andrea shows the new TAPI branch defined in Github, with the purpose to (temporarily?) replace ONF wiki.
-- https://github.com/OpenNetworkingFoundation/TAPI-Activities/tree/tapi-team-activities
+- post meeting note: the branch has been superseded by [TAPI-Activities-wiki](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki) and [TAPI-Documentation](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Documentation)
 
 The TAPI-TEAM-ACTIVITIES directory includes the following subdirectories:
 - Contributions (all authors are invited to resend their contributions)
