@@ -37,9 +37,9 @@ General update
 
 1) Delivery of corrected OAS modules
      - The amended OAS modules are available here:
-       https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/RIA/Ancillary/OAS_250_Corrected
+       https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/tapi-2_5_0-fixes/TAPI-FIXES
      - A warning has been added to the v2.5.0 release page:
-       https://github.com/OpenNetworkingFoundation/TAPI/releases/tag/v2.5.0
+       https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/releases/tag/v2.5.0
      - Andrea is testing an amended version of the yang2oas tool, recently provided by Bartosz
 
 2) Move to LF
@@ -61,7 +61,7 @@ General update
 -------------------------------------------------------------------------------------
 **Discussion item 2**
 
-[Path computation: Path as routing constraint](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/Discussion-%E2%80%90-Path-computation-%E2%80%90-Path-as-routing-constraint)
+[Path computation: Path as routing constraint](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Path-computation-%E2%80%90-Path-as-routing-constraint)
 
 40 mins
 
