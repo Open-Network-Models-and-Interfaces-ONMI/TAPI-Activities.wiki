@@ -33,7 +33,7 @@ So far the last year of all minutes, plans , track of contributions seem lost.
 Nigel has investigated with Arturo whether TIP may (temporarily) host our work. Option postponed because TIP is going to change platform, with December scheduled as blackout month.
 
 Andrea shows the new TAPI branch defined in Github, with the purpose to (temporarily?) replace ONF wiki.
-- https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-team-activities
+- https://github.com/OpenNetworkingFoundation/TAPI-Activities/tree/tapi-team-activities
 
 The TAPI-TEAM-ACTIVITIES directory includes the following subdirectories:
 - Contributions (all authors are invited to resend their contributions)
@@ -51,7 +51,7 @@ Jonathan proposes to discuss the following items at next TAPI call:
 -------------------------------------------------------------------------------------
 **Discussion item 2**
 
-[RPC vs. Data API discussion](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/Discussion-%E2%80%90-RPC-vs-Data-API)
+[RPC vs. Data API discussion](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-RPC-vs-Data-API)
 
 30 mins
 
