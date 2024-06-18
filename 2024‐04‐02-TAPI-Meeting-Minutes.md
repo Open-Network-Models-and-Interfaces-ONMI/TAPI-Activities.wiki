@@ -65,13 +65,13 @@ General update
      - Lyndon may anyway continue to collaborate
 
 
-2) [2.5.0 Review: approve draft patches](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/Discussion-%E2%80%90-Bugs,-Patches)
+2) [2.5.0 Review: approve draft patches](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Bugs,-Patches)
 
  
 -------------------------------------------------------------------------------------
 **Discussion item 2**
 
-[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/Discussion-%E2%80%90-Transceiver-Model)
+[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Transceiver-Model)
 
 30 mins
 

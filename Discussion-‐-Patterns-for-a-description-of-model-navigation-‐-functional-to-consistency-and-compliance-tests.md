@@ -1,4 +1,4 @@
-### [2024‐05‐21 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9005%E2%80%9021-TAPI-Meeting-Minutes)
+### [2024‐05‐21 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9005%E2%80%9021-TAPI-Meeting-Minutes)
 
 Nigel presents some slides with examples of server and lower connection relationships
 1) Connectivity Service "outer" navigation, with a proposal for navigation steps

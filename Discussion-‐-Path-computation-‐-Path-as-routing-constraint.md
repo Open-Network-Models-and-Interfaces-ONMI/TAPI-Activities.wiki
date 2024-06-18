@@ -1,4 +1,4 @@
-### [2024‐01‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9001%E2%80%9009-TAPI-Meeting-Minutes)
+### [2024‐01‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9001%E2%80%9009-TAPI-Meeting-Minutes)
 
 Jonathan presents a slideset (reference OIF 2023.436)
   - Highlighted the difference between link and path constraints
@@ -17,7 +17,7 @@ Jonathan presents a slideset (reference OIF 2023.436)
       https://datatracker.ietf.org/doc/draft-ietf-teas-yang-te/
 
 
-### [2024‐01‐23 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9001%E2%80%9023-TAPI-Meeting-Minutes)
+### [2024‐01‐23 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9001%E2%80%9023-TAPI-Meeting-Minutes)
 
 Jonathan announces a contribution regarding path computation use cases. To be reviewed on next call.
 - Mentioned that connection and path computation will be key subjects for OFC 2025.
@@ -43,7 +43,7 @@ Andrea shows a draft document with a summary of the augments defined in draft-ie
       Andrea: we are here exactly to minimize the unnecessary differences.
   + Jonathan mentions the need to know the power level of signal coming from the other domain, and that computation shall specify spectrum rather than frequencies.
 
-### [2024‐01‐30 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9001%E2%80%9030-TAPI-Meeting-Minutes)
+### [2024‐01‐30 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9001%E2%80%9030-TAPI-Meeting-Minutes)
 
 Andrea shows the Photonic Model diagrams regarding the provisioning of the Connectivity Service,
   with the purpose to identify the more appropriate places where to add CCAMP optical path constraints.
@@ -66,7 +66,7 @@ Andrea shows the Photonic Model diagrams regarding the provisioning of the Conne
 - This and some other found issues seem requiring a short term delivery of a 2.5.1 version.
 
 
-### [2024‐02‐06 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9002%E2%80%9006-TAPI-Meeting-Minutes)
+### [2024‐02‐06 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9002%E2%80%9006-TAPI-Meeting-Minutes)
 
 Jonathan presents a slide set for the Optical Path Computation and Restoration.
 - Since 2003 OIF is interested in network control.

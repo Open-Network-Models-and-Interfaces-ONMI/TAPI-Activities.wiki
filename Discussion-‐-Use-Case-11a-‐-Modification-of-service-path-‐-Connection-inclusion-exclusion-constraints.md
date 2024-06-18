@@ -1,4 +1,4 @@
-### [2024‐04‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9004%E2%80%9009-TAPI-Meeting-Minutes)
+### [2024‐04‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9004%E2%80%9009-TAPI-Meeting-Minutes)
 
 Andrea briefly shows the text of UC11a, proposing to add "connection inclusion/exclusion" to the UC
 - to drive the rerouting of an existing Connectivity Service
@@ -10,7 +10,7 @@ In addition, the current comments in the UML/YANG could be extended, to allow bo
 
 Discussion to be continued.
 
-### [2024‐04‐23 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9004%E2%80%9023-TAPI-Meeting-Minutes)
+### [2024‐04‐23 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9004%E2%80%9023-TAPI-Meeting-Minutes)
 
 The current comments in the UML/YANG could be extended, to allow both the:
 - inclusion/exclusion of server layer Connections for routing constraints
@@ -31,7 +31,7 @@ Same layer orphan Connection:
   + then we may end up with a further partitioning level
   + Discussion to be continued
 
-### [2024‐05‐07 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9005%E2%80%9007-TAPI-Meeting-Minutes)
+### [2024‐05‐07 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9005%E2%80%9007-TAPI-Meeting-Minutes)
 
 Andrea shows some slides with examples of:
 - Connectivity Service creation with Connection inclusion
@@ -52,7 +52,7 @@ Discussion to be continued regarding Connection inclusion at the layer
 - To be clarified the relationship with the "Connection adoption" use case
   + which is the only one described by UML/YANG comments, since (at least) TAPI version 2.1.3
 
-### [2024‐05‐14 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9005%E2%80%9014-TAPI-Meeting-Minutes)
+### [2024‐05‐14 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9005%E2%80%9014-TAPI-Meeting-Minutes)
 
 Andrea shows some slides updated according to last week discussions, below the reviewed text:
 - Connectivity Service Creation
@@ -78,7 +78,7 @@ Andrea shows some slides updated according to last week discussions, below the r
 Nigel suggests that we may add the use case of forcing the deletion of a stranded connection if in conflict with an intent
   - For further discussion
 
-### [2024‐05‐21 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9005%E2%80%9021-TAPI-Meeting-Minutes)
+### [2024‐05‐21 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9005%E2%80%9021-TAPI-Meeting-Minutes)
 
 Andrea shows some slides updated according to last week discussions (onmi2024.AM.002_TAPI_RIASlides20052024.pptx, slides 445 .. 461)
 - Agreed to add "fixed" boolean attribute to Connection object (similarly to TMF-MTNM)

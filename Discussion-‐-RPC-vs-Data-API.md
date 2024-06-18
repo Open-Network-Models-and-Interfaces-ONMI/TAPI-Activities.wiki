@@ -1,4 +1,4 @@
-### [2023‐11‐14 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2023%E2%80%9011%E2%80%9014-TAPI-Meeting-Minutes)
+### [2023‐11‐14 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2023%E2%80%9011%E2%80%9014-TAPI-Meeting-Minutes)
 
 Andrea and Nigel recap the discussion with Orange.
 

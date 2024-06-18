@@ -1,4 +1,4 @@
-### [2023‐11‐28 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2023%E2%80%9011%E2%80%9028-TAPI-Meeting-Minutes)
+### [2023‐11‐28 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2023%E2%80%9011%E2%80%9028-TAPI-Meeting-Minutes)
 
 Andrea shows the slides 141 - 160 of the otcc2022.AM.001_TAPI_RIASlides.pptx, available in the contributions
   (https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/ContributionsForDiscussions)
@@ -8,7 +8,7 @@ Andrea shows the slides 141 - 160 of the otcc2022.AM.001_TAPI_RIASlides.pptx, av
 - Discussed to which degree the transponder to transponder connectivity shall include digital payolad details
 - Preliminary agreed that the model shall be designed to encompass more flavours / scenarios
 
-### [2024‐02‐06 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9002%E2%80%9006-TAPI-Meeting-Minutes)
+### [2024‐02‐06 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9002%E2%80%9006-TAPI-Meeting-Minutes)
 
 Andrea indicates that so far the TAPI RIA has foreseen transponder to transponder connectivities in strict conformance to G.709 OTN payload.
 - This could be a limitation, given the variety of existing solutions, e.g.
@@ -26,7 +26,7 @@ Andrea indicates that so far the TAPI RIA has foreseen transponder to transponde
 
 - To be explored whether the new OTSiMCA CS model will be added to or will replace the current one.
 
-### [2024‐02‐20 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9002%E2%80%9020-TAPI-Meeting-Minutes)
+### [2024‐02‐20 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9002%E2%80%9020-TAPI-Meeting-Minutes)
 
 Andrea recalls that so far the TAPI RIA has foreseen transponder to transponder connectivity config/state model optimized to G.709 OTN payload.
 - This could be a limitation, given the variety of existing solutions, e.g.
@@ -38,7 +38,7 @@ Andrea recalls that so far the TAPI RIA has foreseen transponder to transponder 
 
 - Discussion to be continued.
 
-### [2024‐03‐26 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9003%E2%80%9026-TAPI-Meeting-Minutes)
+### [2024‐03‐26 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9003%E2%80%9026-TAPI-Meeting-Minutes)
 
 Andrea shows some new figures regarding the transponder to transponder connectivity
   - General agreement on the approach

@@ -70,14 +70,14 @@ General update
 -------------------------------------------------------------------------------------
 **Discussion item 2**
 
-[Bugs, Patches](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/Discussion-%E2%80%90-Bugs,-Patches)
+[Bugs, Patches](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Bugs,-Patches)
  
 45 mins
 
 -------------------------------------------------------------------------------------
 **Discussion item 3**
 
-[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/Discussion-%E2%80%90-Transceiver-Model)
+[Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Transceiver-Model)
 
 45 mins
 

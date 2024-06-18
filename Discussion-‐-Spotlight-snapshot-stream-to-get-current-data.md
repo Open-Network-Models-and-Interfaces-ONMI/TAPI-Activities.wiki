@@ -1,4 +1,4 @@
-### [2024‐05‐07 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9005%E2%80%9007-TAPI-Meeting-Minutes)
+### [2024‐05‐07 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9005%E2%80%9007-TAPI-Meeting-Minutes)
 
 Nigel presents a slide set with the description of the feature / use case
 - Distinction between
@@ -46,7 +46,7 @@ Andrea shows the power-measurement-pac which augments the photonic media CEP
   + Agreed that attempting to isolate the unstable parameters by the schema is an unflexible solution
     - what is considered unstable in system A may be considered stable in system B
 
-### [2024‐05‐14 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9005%E2%80%9014-TAPI-Meeting-Minutes)
+### [2024‐05‐14 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9005%E2%80%9014-TAPI-Meeting-Minutes)
 
 Nigel presents a slide set with the description of the feature / use case
 - https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/blob/tapi-team-activities/TAPI-TEAM-ACTIVITIES/ContributionsForDiscussions/otcc2024.ND.002_SpotlightAndSnapshotStreams.pptx

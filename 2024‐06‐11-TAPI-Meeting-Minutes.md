@@ -101,7 +101,7 @@ Nigel proposes to use recent RIA versions as reference for missing/underspecifie
 -------------------------------------------------------------------------------------
 **Discussion item 3**
 
-[Discussion ‐ Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/Discussion-%E2%80%90-Transceiver-Model)
+[Discussion ‐ Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Transceiver-Model)
 
 30 mins
 

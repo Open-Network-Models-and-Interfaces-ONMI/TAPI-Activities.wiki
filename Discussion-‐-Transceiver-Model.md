@@ -1,4 +1,4 @@
-### [2024‐02‐06 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9002%E2%80%9006-TAPI-Meeting-Minutes)
+### [2024‐02‐06 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9002%E2%80%9006-TAPI-Meeting-Minutes)
 
 Andrea shows the related UML diagrams of version 2.5.0
 - After some discussion, it was agreed that:
@@ -20,7 +20,7 @@ Andrea shows the related UML diagrams of version 2.5.0
 - Esther also clarifies that the transceiver standard profile needs also the line-coding-rate parameter to be fully defined.
   + ITU-T it was decided to not include this parameter to improve flexibility.
 
-### [2024‐02‐20 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9002%E2%80%9020-TAPI-Meeting-Minutes)
+### [2024‐02‐20 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9002%E2%80%9020-TAPI-Meeting-Minutes)
 
 Andrea shows the IETF drafts he is parsing to update TAPI
 - Gabriele and Esther clarify that
@@ -37,7 +37,7 @@ Andrea shows the IETF drafts he is parsing to update TAPI
 - Andrea will review the indicated IETF drafts, for inclusion in TAPI
   + and provide feedback to Gabriele as necessary
 
-### [2024‐02‐27 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9002%E2%80%9027-TAPI-Meeting-Minutes)
+### [2024‐02‐27 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9002%E2%80%9027-TAPI-Meeting-Minutes)
 
 
 Andrea shows the updated UML diagrams
@@ -54,7 +54,7 @@ Andrea shows the updated UML diagrams
   + indicated the reference: IA OIF-C-CMIS-01.1 Table 7
   + for further discussion
 
-### [2024‐03‐05 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9003%E2%80%9005-TAPI-Meeting-Minutes)
+### [2024‐03‐05 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9003%E2%80%9005-TAPI-Meeting-Minutes)
 
 Andrea shows the updated UML diagrams
 - Esther clarifies that the transceiver profile models both capabilities and configuration
@@ -71,7 +71,7 @@ Andrea shows the updated UML diagrams
   + Andrea will review and map/add to TAPI
     - Purpose is the correct mapping of PM metrics detected on OpenConfig side and then passed to TAPI i/f
 
-### [2024‐03‐12 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9003%E2%80%9012-TAPI-Meeting-Minutes)
+### [2024‐03‐12 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9003%E2%80%9012-TAPI-Meeting-Minutes)
 
 Discussed the https://datatracker.ietf.org/doc/draft-ietf-ccamp-optical-impairment-topology-yang
   - Nigel asks clarification regarding the standard mode, where only G.698.2 is mentioned, while TAPI currently lists:
@@ -97,7 +97,7 @@ Discussed the https://datatracker.ietf.org/doc/draft-ietf-ccamp-optical-impairme
 	  - the "explicit profile" being in the "templates" subtree.
   - Further investigation is necessary on draft-ietf-ccamp-optical-impairment-topology before to complete the mapping to TAPI
 
-### [2024‐03‐19 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9003%E2%80%9019-TAPI-Meeting-Minutes)
+### [2024‐03‐19 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9003%E2%80%9019-TAPI-Meeting-Minutes)
 
 Andrea is editing a document including the OpenConfig and CCAMP PM metrics
   - References are
@@ -120,12 +120,12 @@ Andrea is editing a document including the OpenConfig and CCAMP PM metrics
 
   - Instead to add further parameters to the standard profile, maybe define a new, fourth one like "standard delta".
 
-### [2024‐03‐26 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9003%E2%80%9026-TAPI-Meeting-Minutes)
+### [2024‐03‐26 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9003%E2%80%9026-TAPI-Meeting-Minutes)
 
 Andrea asks if there are news/progresses in https://datatracker.ietf.org/doc/draft-ietf-ccamp-optical-impairment-topology-yang/
   - No news, hence agreed that Andrea will adapt TAPI transceiver model according to currently available definitions
 
-### [2024‐04‐02 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9004%E2%80%9002-TAPI-Meeting-Minutes)
+### [2024‐04‐02 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9004%E2%80%9002-TAPI-Meeting-Minutes)
 
 Andrea shows slides regarding the model of transceiver
 - capabilities
@@ -145,7 +145,7 @@ Jonathan: the draft-ietf-ccamp-optical-impairment-topology-yang-15 is assuming a
 -  To accommodate those signals, the network needs to provide XPM/SPM/4WM parameters to compute the cross-talk.
 -  Lets continue the discussion on next week’s call.
  
-### [2024‐06‐04 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9006%E2%80%9004-TAPI-Meeting-Minutes)
+### [2024‐06‐04 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9006%E2%80%9004-TAPI-Meeting-Minutes)
 
 Andrea shows the updated slides regarding the model of transceiver modes, from the perspective of:
 - capability
@@ -156,7 +156,7 @@ Esther explains that in both IETF CCAMP and OpenConfig the transceiver function 
 - Andrea recalls that TAPI model decouples the physical and logical models, and describes capabilities through dedicated structures referenced by NEP instances
   + Andrea will update the figures
 
-### [2024‐06‐11 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9006%E2%80%9011-TAPI-Meeting-Minutes)
+### [2024‐06‐11 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9006%E2%80%9011-TAPI-Meeting-Minutes)
 
 Andrea shows the slides updated according to the discussion of last week.
 - There is a preliminary agreement on slide 3), to be further discussed with IETF representatives.

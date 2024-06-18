@@ -1,4 +1,4 @@
-### [2024‐02‐27 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9002%E2%80%9027-TAPI-Meeting-Minutes)
+### [2024‐02‐27 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9002%E2%80%9027-TAPI-Meeting-Minutes)
 
 Reviewed contribution
 
@@ -15,7 +15,7 @@ Andrea presents the slides
   - Agreed to prepare for the next week a proposal for the plan of corrections/enhancements
     + Anders will bring back the plan to MUST, for evaluation.
 
-### [2024‐03‐12 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9003%E2%80%9012-TAPI-Meeting-Minutes)
+### [2024‐03‐12 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9003%E2%80%9012-TAPI-Meeting-Minutes)
 
 2.5.0 Review: plan for corrections and enhancements
    + Andrea shows the used process for bugs/regressions, applicable to any TAPI delivery:
@@ -40,7 +40,7 @@ Andrea presents the slides
     - "This issue has been closed due to the lack of activity for more than one year.
        Please reopen it if follow up is necessary."
 
-### [2024‐03‐19 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9003%E2%80%9019-TAPI-Meeting-Minutes)
+### [2024‐03‐19 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9003%E2%80%9019-TAPI-Meeting-Minutes)
 
 2.5.0 Review: plan for corrections and enhancements
  - Esther reports the perplexities regarding the currently proposed management of patches for TAPI version 2.5.0
@@ -65,7 +65,7 @@ Proposal to close all issues older than 2023
   + "This issue has been closed due to the lack of activity for more than one year.
      Please reopen it if follow up is necessary."
 
-### [2024‐03‐26 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9003%E2%80%9026-TAPI-Meeting-Minutes)
+### [2024‐03‐26 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9003%E2%80%9026-TAPI-Meeting-Minutes)
 
 2.5.0 Review: plan for corrections and enhancements
 
@@ -85,7 +85,7 @@ Proposal to close all issues older than 2023
 - All the other issues have been closed, as agreed last week
   + Note that the closed issues are still available
 
-### [2024‐04‐02 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9004%E2%80%9002-TAPI-Meeting-Minutes)
+### [2024‐04‐02 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9004%E2%80%9002-TAPI-Meeting-Minutes)
 
 - Andrea shows the draft 2.5.1 release based on
   + https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-2_5_0-fixes (old link)
@@ -93,7 +93,7 @@ Proposal to close all issues older than 2023
 - Proposal is agreed - Andrea will deliver 2.5.1
   + Esther confirms the general agreement in TIP MUST regarding TAPI 2.5.1 for patches
 
-### [2024‐04‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2024%E2%80%9004%E2%80%9009-TAPI-Meeting-Minutes)
+### [2024‐04‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9004%E2%80%9009-TAPI-Meeting-Minutes)
 
 - Andrea shows the draft 2.5.1 release
 - Proposal is agreed with some amendments in the text
