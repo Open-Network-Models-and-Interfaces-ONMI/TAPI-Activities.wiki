@@ -32,7 +32,7 @@ General update
 
 1) 2.5.0 OAS issues
      - The amended OAS modules are available in the "develop" branch:
-       https://github.com/OpenNetworkingFoundation/TAPI/tree/develop
+       https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/develop
 
 2) Move to LF
      - Gabriele: does LF believe in OTCC/TAPI?
