@@ -67,7 +67,7 @@ Andrea shows the updated UML diagrams
   + Also _powerManagementConfigPac to be removed
 
 - Esther provides the list of OpenConfig PM metrics:
-  https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/Contributions/openconfig-pms.txt
+  https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/Contributions/openconfig-pms.txt
   + Andrea will review and map/add to TAPI
     - Purpose is the correct mapping of PM metrics detected on OpenConfig side and then passed to TAPI i/f
 

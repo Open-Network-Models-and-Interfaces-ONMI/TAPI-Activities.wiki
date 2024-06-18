@@ -6,7 +6,7 @@
 
 ### [2024‐04‐30 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9004%E2%80%9030-TAPI-Meeting-Minutes)
 
-Andrea edits the https://github.com/OpenNetworkingFoundation/TAPI/blob/tapi-team-activities/TAPI-TEAM-ACTIVITIES/Plan/planForV2_6.txt
+Andrea edits the https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/Plan/planForV2_6.txt
 
 Agreed and assigned priorities and owners
 - Lifecycle state, Roshan highlights that it is a read-only attribute, hence how to provision it?

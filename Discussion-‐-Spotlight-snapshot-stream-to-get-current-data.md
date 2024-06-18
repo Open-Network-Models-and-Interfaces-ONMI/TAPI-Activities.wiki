@@ -49,7 +49,7 @@ Andrea shows the power-measurement-pac which augments the photonic media CEP
 ### [2024‐05‐14 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9005%E2%80%9014-TAPI-Meeting-Minutes)
 
 Nigel presents a slide set with the description of the feature / use case
-- https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/blob/tapi-team-activities/TAPI-TEAM-ACTIVITIES/ContributionsForDiscussions/otcc2024.ND.002_SpotlightAndSnapshotStreams.pptx
+- https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/otcc2024.ND.002_SpotlightAndSnapshotStreams.pptx
 - Spotlight stream, using gNMI/Protobuf format
 - The OAM Job driving the snapshot and spotlight measurements
 - Outstanding: How to model a property in an entity that can be acquired via snapshot/spotlight but that should not be read on get and should not be notified/streamed normally?

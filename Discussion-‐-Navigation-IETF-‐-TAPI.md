@@ -1,7 +1,7 @@
 ### [2024‐05‐14 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9005%E2%80%9014-TAPI-Meeting-Minutes)
 
 Nigel presents some slides from
-  - https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/blob/tapi-team-activities/TAPI-TEAM-ACTIVITIES/Contributions/otcc2024.ND.001_VariousTapiAssociations.pptx
+  - https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/Contributions/otcc2024.ND.001_VariousTapiAssociations.pptx
   - It is proposed an
     + extension to RFC8345 as an augmentation maintained by ONF TAPI
       - a reference to "supporting-tapi-cep"

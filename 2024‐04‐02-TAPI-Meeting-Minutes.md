@@ -21,7 +21,7 @@ _TAPI team will at most agree recommendations, with final agreement postponed._
 - General update
   + Update on Linux Foundation
   + New link to ONMI Project from https://www.linuxfoundation.org/projects
-  + 2.5.1 Review and final approval (https://github.com/OpenNetworkingFoundation/TAPI/releases)
+  + 2.5.1 Review and final approval (https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/releases)
   + Brief review of open/closed issues
 - Photonic Model: continue the fix/update of the transceiver provisioning model
   + check transceiver profile and transceiver parameters
@@ -60,7 +60,7 @@ General update
      - Jonathan found a description as a LF pre-release platform for LF projects: https://docs.linuxfoundation.org/v2/project-control-center-pcc-pre-release  
    + Lyndon has distributed the draft of TIP MoU, with Scott Nicholas’ comments (TIP - LF MOU 3-29-2024)
    + Lyndon also distributed the summary of LF proposals regarding ONMI project future (ONMIProjectFuture_3april2024)
-     - Both contributions are available in https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/ContributionsForDiscussions
+     - Both contributions are available in https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/ContributionsForDiscussions
    + Jonathan recalls that Lyndon is leaving Ciena, his role being moved to Nigel
      - Lyndon may anyway continue to collaborate
 

@@ -56,7 +56,7 @@ General update
 
 2) 2.5.0 Review: plan for corrections and enhancements
    + Andrea shows the new repository for the 2.5.0 patches:
-     https://github.com/OpenNetworkingFoundation/TAPI/tree/tapi-2_5_0-fixes/TAPI-FIXES
+     https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/tapi-2_5_0-fixes/TAPI-FIXES
    + So far defined two patches, regarding Photonic Media and Notification modules
    + The patches are defined in separate Yang modules, as augments of 2.5.0 constructs
      - this allows to maintain unaltered the original 2.5.0 Yang modules

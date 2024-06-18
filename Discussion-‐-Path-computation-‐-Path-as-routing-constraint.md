@@ -23,7 +23,7 @@ Jonathan announces a contribution regarding path computation use cases. To be re
 - Mentioned that connection and path computation will be key subjects for OFC 2025.
 
 Andrea shows a draft document with a summary of the augments defined in draft-ietf-teas-yang-path-computation-21.txt:
-- https://github.com/OpenNetworkingFoundation/TAPI/blob/tapi-team-activities/TAPI-TEAM-ACTIVITIES/ContributionsForDiscussions/ietfCcampTeasPathComp_am23012024.txt
+- https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/ietfCcampTeasPathComp_am23012024.txt
 - Next step: start updating the TAPI model, at least the Connectivity Service constraints.
   Regarding TAPI Path Computation, we still miss the related use cases.
 
