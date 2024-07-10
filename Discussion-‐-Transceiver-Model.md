@@ -186,4 +186,8 @@ Roshan proposes that the transceiver-capability-pac shall be reference by the SI
   + These capabilities are useful
     - for path computation purposes, i.e. at planning time, where no service is present
     - at service creation time for detailed routing constraints - hence with a deeper knowledge of the network than the SIP is designed to provide
-- 
+
+Preliminary agreement on keeping the transceiver-capability-pac on the NEP
+  - To be evaluated whether to always consider the bottom most NEP
+
+Andrea asks opinions regarding the 
