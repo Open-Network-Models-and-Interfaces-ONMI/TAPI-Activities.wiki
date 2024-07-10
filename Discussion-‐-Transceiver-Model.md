@@ -175,13 +175,13 @@ Andrea shows the slides updated according to the discussion of last week.
 
 ### [2024‐07‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9007%E2%80%9009-TAPI-Meeting-Minutes)
 
-Andrea shows the slides updated according to the discussion of last weeks.
+Andrea shows the slides updated according to the discussions of last weeks
 
-Roshan proposes that the transceiver-capability-pac shall be reference by the SIP, rather than the NEP.
+Roshan proposes that the transceiver-capability-pac shall be included by the SIP, rather than by the NEP
 - Arturo agrees
 - Nigel recalls that the role of the SIP is at a different abstraction level
-  + e.g. potentially there could be one SIP for many NEPs, in case the choice of the NEP is not relevant for service provisioning
-    In general, the combination of capability info would be more complex on the SIP wrt the NEP
+  + e.g. potentially there could be one SIP for many NEPs, in case the choice among these NEP is not relevant for service provisioning
+    - in general, the combinations of capability info would be more complex on the SIP wrt the NEP
   + while the NEP is more hardware oriented
   + These capabilities are useful
     - for path computation purposes, i.e. at planning time, where no service is present
@@ -190,7 +190,7 @@ Roshan proposes that the transceiver-capability-pac shall be reference by the SI
 Preliminary agreement on keeping the transceiver-capability-pac on the NEP
   - To be evaluated whether to always consider the bottom most NEP
 
-Andrea asks opinions regarding whether centralize or distribute the additional parameters:
+Andrea asks opinions regarding whether to centralize or to distribute the additional parameters:
 
 ![image](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/assets/12828376/2757f44a-51d6-4285-84d8-130a964db8c3)
 
@@ -202,9 +202,9 @@ Andrea asks opinions regarding whether centralize or distribute the additional p
 After some discussion, the preliminary agreement is that these parameters are valid candidates for centralization.
 
 Arturo, what about capabilities directly exposed by the equipment model?
-- Nigel recalls that in a very old implementation the equipment model showed also capabilities to allow planning application before even the hardware deployment
-- Also noted that the capabilities could depend also on different combinations of same hardware components.
-- Furthermore, the capabilities exposed by (vendor) equipment model could be later selectede/restricted by (customer) equipment model
+- Nigel recalls that in a very old implementation the equipment model showed also capabilities, to allow planning applications before even the hardware deployment
+- Also noted that the capabilities could depend on different combinations of same hardware components
+- Furthermore, the capabilities exposed by (vendor) equipment model could be later selected/restricted by (customer) equipment model
   + i.e. Customer X is using a subset of the capabilities as declared by Vendor Y
 
 - Andrea underlines that the capabilities under discussion are the _transmission_ capabilities provided by the hardware
