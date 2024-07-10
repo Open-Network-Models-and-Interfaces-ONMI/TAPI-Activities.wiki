@@ -106,17 +106,7 @@ Andrea is editing a document including the OpenConfig and CCAMP PM metrics
   - Regarding Transceiver Modes, it seems confirmed that G.698.2 left a degree of freedom regarding line-coding-bitrate
     + For the following parameters it seems that they could be needed for both profile/template and transceiver instance:
 	
-	 +--ro min-central-frequency?
- 	 |       frequency-thz
- 	 +--ro max-central-frequency?
- 	 |       frequency-thz
- 	 +--ro transceiver-tunability?
- 	 |       frequency-ghz
- 	 +--ro tx-channel-power-min?     power-dbm
- 	 +--ro tx-channel-power-max?     power-dbm
- 	 +--ro rx-channel-power-min?     power-dbm
- 	 +--ro rx-channel-power-max?     power-dbm
- 	 +--ro rx-total-power-max?       power-dbm
+- min-central-frequency, max-central-frequency, transceiver-tunability, tx-channel-power-min, tx-channel-power-max, rx-channel-power-min, rx-channel-power-max, rx-total-power-max
 
   - Instead to add further parameters to the standard profile, maybe define a new, fourth one like "standard delta".
 
@@ -202,7 +192,7 @@ Andrea asks opinions regarding whether to centralize or to distribute the additi
 After some discussion, the preliminary agreement is that these parameters are valid candidates for centralization.
 
 Arturo, what about capabilities directly exposed by the equipment model?
-- Nigel recalls that in a very old implementation the equipment model showed also capabilities, to allow planning applications before even the hardware deployment
+- Nigel recalls that in a very old implementation the equipment model showed also capabilities, to allow planning applications even before the hardware deployment
 - Also noted that the capabilities could depend on different combinations of same hardware components
 - Furthermore, the capabilities exposed by (vendor) equipment model could be later selected/restricted by (customer) equipment model
   + i.e. Customer X is using a subset of the capabilities as declared by Vendor Y
