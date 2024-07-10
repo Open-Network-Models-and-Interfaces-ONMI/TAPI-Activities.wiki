@@ -194,4 +194,20 @@ Andrea asks opinions regarding whether centralize or distribute the additional p
 
 ![image](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/assets/12828376/2757f44a-51d6-4285-84d8-130a964db8c3)
 
+- Arturo recalls that in OpenConfig the model is more hardware oriented and these parameters are replicated per each instance of transceiver
+- According to Nigel, these parameters are more _type based_
+  + E.g. the min-central-frequency is fixed per equipment type
+- Nigel adds that leaving these info distributed will open the door to further replications and hence less efficiency
+
 After some discussion, the preliminary agreement is that these parameters are valid candidates for centralization.
+
+Arturo, what about capabilities directly exposed by the equipment model?
+- Nigel recalls that in a very old implementation the equipment model showed also capabilities to allow planning application before even the hardware deployment
+- Also noted that the capabilities could depend also on different combinations of same hardware components.
+- Furthermore, the capabilities exposed by (vendor) equipment model could be later selectede/restricted by (customer) equipment model
+  + i.e. Customer X is using a subset of the capabilities as declared by Vendor Y
+
+- Andrea underlines that the capabilities under discussion are the _transmission_ capabilities provided by the hardware
+  + hence should appear at least in the topology model
+
+Discussion to be continued.
