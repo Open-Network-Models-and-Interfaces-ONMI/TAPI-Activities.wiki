@@ -173,3 +173,17 @@ Andrea shows the slides updated according to the discussion of last week.
 
 ![](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/onmi2024.AM.002_TAPI_RIASlides3.jpg)
 
+### [2024‐07‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9007%E2%80%9009-TAPI-Meeting-Minutes)
+
+Andrea shows the slides updated according to the discussion of last weeks.
+
+Roshan proposes that the transceiver-capability-pac shall be reference by the SIP, rather than the NEP.
+- Arturo agrees
+- Nigel recalls that the role of the SIP is at a different abstraction level
+  + e.g. potentially there could be one SIP for many NEPs, in case the choice of the NEP is not relevant for service provisioning
+    In general, the combination of capability info would be more complex on the SIP wrt the NEP
+  + while the NEP is more hardware oriented
+  + These capabilities are useful
+    - for path computation purposes, i.e. at planning time, where no service is present
+    - at service creation time for detailed routing constraints - hence with a deeper knowledge of the network than the SIP is designed to provide
+- 
