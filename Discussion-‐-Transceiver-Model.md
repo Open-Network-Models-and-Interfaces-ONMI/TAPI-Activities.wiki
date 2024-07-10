@@ -190,4 +190,8 @@ Roshan proposes that the transceiver-capability-pac shall be reference by the SI
 Preliminary agreement on keeping the transceiver-capability-pac on the NEP
   - To be evaluated whether to always consider the bottom most NEP
 
-Andrea asks opinions regarding the 
+Andrea asks opinions regarding whether centralize or distribute the additional parameters:
+
+![image](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/assets/12828376/2757f44a-51d6-4285-84d8-130a964db8c3)
+
+After some discussion, the preliminary agreement is that these parameters are valid candidates for centralization.
