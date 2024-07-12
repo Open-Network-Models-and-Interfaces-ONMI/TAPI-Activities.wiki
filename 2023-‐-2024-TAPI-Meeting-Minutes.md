@@ -25,3 +25,4 @@
 | [2024‐05‐21 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9005%E2%80%9021-TAPI-Meeting-Minutes) |   |
 | [2024‐06‐04 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9006%E2%80%9004-TAPI-Meeting-Minutes) |   |
 | [2024‐06‐11 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9006%E2%80%9011-TAPI-Meeting-Minutes) |   |
+| [2024‐07‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9007%E2%80%9009-TAPI-Meeting-Minutes) |   |
