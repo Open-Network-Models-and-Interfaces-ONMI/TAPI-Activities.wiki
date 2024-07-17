@@ -63,8 +63,11 @@ TAPI future
 
 - Andrea will retire at the end of this month and Nigel will suspend his working activity for 6 months / one year
   + Arturo: we need to consolidate the temporary or permanent replacement for Andrea and Nigel
-  + We could start a phase of minimal support, e.g. tracking issues and solving problems, no new features, no commits on TAPI repo
-  + 
+  + We could start a phase of minimal support, e.g. tracking issues and solving problems, no new features, no commits on TAPI repo until a new editor will step in
+  + Roshan agrees on a phase of polishing and maintaining
+  + Arturo proposes a TST meeting in September to discuss the way forward for the TAPI project
+  + Andrea will prepare an announcement, to inform community of TAPI suspended state
+  + Arturo and Ramon agree that the interest in the industry is still high
 
 
 -------------------------------------------------------------------------------------
@@ -72,6 +75,6 @@ TAPI future
 
 [Discussion ‐ Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Transceiver-Model)
 
-100 mins
+70 mins
 
 -------------------------------------------------------------------------------------
