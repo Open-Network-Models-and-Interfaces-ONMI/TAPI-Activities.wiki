@@ -53,4 +53,12 @@ Andrea presents the usage of OTSiMCA layer protocol qualifier to enhance the dec
 
 ![image](https://github.com/user-attachments/assets/1a290545-9ff7-4c00-a9da-a6f8dbb8c29d)
 
-Ramon proposes to simplify the DSR ov er OTSiMC model, by skipping OTSiMCA layer in case there is no multiplexing at L1, i.e. only one DSR CEP client of DSR NEP client of OTSiMC CEP(s).
+- Ramon proposes to simplify the DSR over OTSiMC model, by skipping OTSiMCA layer in case there is no multiplexing at L1, i.e. only one DSR CEP client of DSR NEP client of OTSiMC CEP(s). Agreed.
+- Roshan agrees the general approach but suggests to add more explanation
+- Ramon, Arturo: the "backward compatible" in the picture are uncorrect, change in "aligned with". Agreed.
+  + In fact, everything is backward compatible, as the OTSiMCA layer management is an addition wrt current RIA 3.1
+
+Below the amended picture:
+
+![image](https://github.com/user-attachments/assets/b205e84b-dc9a-42ca-8730-5c26fd517e88)
+
