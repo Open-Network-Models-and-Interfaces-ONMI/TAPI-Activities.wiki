@@ -73,7 +73,7 @@ TAPI future
 -------------------------------------------------------------------------------------
 **Discussion item 2**
 
-[Discussion ‐ Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Transceiver-Model)
+[Continue the discussion on digital payload of photonic media](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Digital-payload-of-photonic-media-%E2%80%90-Model-enhancements-and-generalizations)
 
 70 mins
 
