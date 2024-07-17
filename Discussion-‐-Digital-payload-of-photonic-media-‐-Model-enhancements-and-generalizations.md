@@ -58,10 +58,8 @@ Andrea presents the usage of OTSiMCA layer protocol qualifier to enhance the dec
 - Ramon, Arturo: the "backward compatible" in the picture are uncorrect, change in "aligned with". Agreed.
   + In fact, everything is backward compatible, as the OTSiMCA layer management is an addition wrt current RIA 3.1
 
-Below the amended picture:
+Below the amended pictures:
 
 ![image](https://github.com/user-attachments/assets/795ba79b-c6fe-4552-8358-8f81d18dd148)
 
 ![image](https://github.com/user-attachments/assets/8fb3bac0-217d-4d5b-9042-197cc2573dae)
-
-
