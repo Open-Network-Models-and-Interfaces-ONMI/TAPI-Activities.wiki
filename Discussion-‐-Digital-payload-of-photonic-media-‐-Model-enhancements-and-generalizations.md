@@ -46,3 +46,11 @@ Andrea shows some new figures regarding the transponder to transponder connectiv
     + OTU/ODU or OTSiMCA CEP instance, unique client of the NEP which represents the digital payload supported by one or more optical carriers
   - Use dash-dot line for alternative choices in the functional stack
   - Agreed that descriptions - of even multiple cases - anyway reduce the variety of implementations
+
+### [2024‐07‐16 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9007%E2%80%9016-TAPI-Meeting-Minutes)
+
+Andrea presents the usage of OTSiMCA layer protocol qualifier to enhance the decoupling of L0 and L1 models.
+
+![image](https://github.com/user-attachments/assets/1a290545-9ff7-4c00-a9da-a6f8dbb8c29d)
+
+Ramon proposes to simplify the DSR ov er OTSiMC model, by skipping OTSiMCA layer in case there is no multiplexing at L1, i.e. only one DSR CEP client of DSR NEP client of OTSiMC CEP(s).
