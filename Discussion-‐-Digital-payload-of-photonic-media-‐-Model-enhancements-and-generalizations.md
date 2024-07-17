@@ -60,5 +60,8 @@ Andrea presents the usage of OTSiMCA layer protocol qualifier to enhance the dec
 
 Below the amended picture:
 
-![image](https://github.com/user-attachments/assets/b205e84b-dc9a-42ca-8730-5c26fd517e88)
+![image](https://github.com/user-attachments/assets/795ba79b-c6fe-4552-8358-8f81d18dd148)
+
+![image](https://github.com/user-attachments/assets/8fb3bac0-217d-4d5b-9042-197cc2573dae)
+
 
