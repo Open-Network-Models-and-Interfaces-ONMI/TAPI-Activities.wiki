@@ -75,6 +75,7 @@ TAPI future
 **Discussion item 3**
 
 Completed the review of Roshan's [comments to the draft of TR-547 v3.2](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/issues/593)
+- Solved all comments
 
 15 mins
 
