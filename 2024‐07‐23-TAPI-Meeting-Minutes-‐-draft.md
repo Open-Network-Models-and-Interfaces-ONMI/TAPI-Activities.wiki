@@ -52,7 +52,8 @@ General update
 TAPI future
 
 - Andrea will retire at the end of this month and Nigel will suspend his working activity for 6 months / one year
-- No news wrt past week, confirmed that:
+- Nigel confirms that Ciena has nominated Brian Johnson to take on some TAPI activities whilst Nigel is not available
+- No other news wrt past week, confirmed that:
   + Arturo will schedule a TST meeting in September, to discuss the way forward for the TAPI project
   + Andrea and Nigel will prepare an announcement, to inform community of TAPI suspended state
 
