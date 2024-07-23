@@ -63,3 +63,9 @@ Below the amended pictures:
 ![image](https://github.com/user-attachments/assets/795ba79b-c6fe-4552-8358-8f81d18dd148)
 
 ![image](https://github.com/user-attachments/assets/8fb3bac0-217d-4d5b-9042-197cc2573dae)
+
+### [2024‐07‐23 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9007%E2%80%9023-TAPI-Meeting-Minutes)
+
+Andrea presents the slides updated according to the agreements of last week.
+- Gabriele, Ramon and Roshan consider the usage of OTSiMCA layer protocol qualifier as potentially misleading
+
