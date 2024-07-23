@@ -15,6 +15,7 @@ _TAPI team will at most agree recommendations, with final agreement postponed._
 - Roshan Joyce
 - Arturo Mayoral
 - Ramon Casellas
+- Gabriele Galimberti
 
 **Tentative agenda:**
 
@@ -46,17 +47,14 @@ _TAPI team will at most agree recommendations, with final agreement postponed._
 
 General update
 
-45 mins
+10 mins
 
 TAPI future
 
 - Andrea will retire at the end of this month and Nigel will suspend his working activity for 6 months / one year
-  + Arturo: we need to consolidate the temporary or permanent replacement for Andrea and Nigel
-  + We could start a phase of minimal support, e.g. tracking issues and solving problems, no new features, no commits on TAPI repo until a new editor will step in
-  + Roshan agrees on a phase of polishing and maintaining
-  + Arturo proposes a TST meeting in September to discuss the way forward for the TAPI project
-  + Andrea will prepare an announcement, to inform community of TAPI suspended state
-  + Arturo and Ramon agree that the interest in the industry is still high
+- No news wrt past week, confirmed that:
+  + Arturo will schedule a TST meeting in September, to discuss the way forward for the TAPI project
+  + Andrea and Nigel will prepare an announcement, to inform community of TAPI suspended state
 
 
 -------------------------------------------------------------------------------------
@@ -64,6 +62,20 @@ TAPI future
 
 [Continue the discussion on digital payload of photonic media](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Digital-payload-of-photonic-media-%E2%80%90-Model-enhancements-and-generalizations)
 
-70 mins
+50 mins
+
+-------------------------------------------------------------------------------------
+**Discussion item 3**
+
+[Discussion ‐ Transceiver Model](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Transceiver-Model)
+
+50 mins
+
+-------------------------------------------------------------------------------------
+**Discussion item 3**
+
+Completed the review of Roshan's [comments to the draft of TR-547 v3.2](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/issues/593)
+
+15 mins
 
 -------------------------------------------------------------------------------------
