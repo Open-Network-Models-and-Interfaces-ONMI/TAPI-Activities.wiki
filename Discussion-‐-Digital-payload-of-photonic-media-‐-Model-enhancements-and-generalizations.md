@@ -68,4 +68,7 @@ Below the amended pictures:
 
 Andrea presents the slides updated according to the agreements of last week.
 - Gabriele, Ramon and Roshan consider the usage of OTSiMCA layer protocol qualifier as potentially misleading
+  + after some discussion, agreed to consider a better term if proposed
+- Some clarifications and corrections to the slides, which are essentially agreed
+  + Andrea will update the RIA accordingly
 
