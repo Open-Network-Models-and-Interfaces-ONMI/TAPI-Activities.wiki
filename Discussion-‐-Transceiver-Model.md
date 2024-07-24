@@ -210,3 +210,14 @@ Andrea presents the slides updated according to the agreements of last week.
     - all the parameters of the _explicit_ mode are optional, hence different vendors may publish different, not overlapping sets
     - the right value combination is scarce and incomplete even in the CMIS model
   + exactly for this reason the _standard_ and _organizational_ modes were introduced
+- Arturo adds the consideration that the value of _explicit_ mode is to **add** further details to the _standard_ and _organizational_ modes
+  + useful to configure the interoperability tests
+
+Andrea highlights the recursive usage of the Profile object
+- Roshan asks clarifications regarding the "hardware based profile"
+  + as suggested by Nigel, to group together the references to the profiles supported by a given hardware
+    - avoiding repetitions and better decoupling the centralized info
+  + Agreed to define the recursive relationship as "grouping", moving it to the Tapi Common and leave it optional in the RIA
+- Gabriele: IETF models do not scale, the information is replicated on instance base
+  + the parameters of the _explicit_ mode are potentially replicated per each real transceiver of the network
+  + centralization is necessary
