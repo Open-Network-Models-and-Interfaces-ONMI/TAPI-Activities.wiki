@@ -216,7 +216,7 @@ Andrea presents the slides updated according to the agreements of last week.
 Andrea highlights the recursive usage of the Profile object
 - Roshan asks clarifications regarding the "hardware based profile"
   + as suggested by Nigel, to group together the references to the profiles supported by a given hardware
-    - avoiding repetitions and better decoupling the centralized info
+    - avoiding repetitions and providing a better organization of the centralized info
   + Agreed to define the recursive relationship as "grouping", moving it to the Tapi Common and leave it optional in the RIA
 - Gabriele: IETF models do not scale, the information is replicated on instance base
   + the parameters of the _explicit_ mode are potentially replicated per each real transceiver of the network
