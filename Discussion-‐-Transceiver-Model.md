@@ -210,7 +210,7 @@ Andrea presents the slides updated according to the agreements of last week.
     - all the parameters of the _explicit_ mode are optional, hence different vendors may publish different, not overlapping sets
     - the right value combination is scarce and incomplete even in the CMIS model
   + exactly for this reason the _standard_ and _organizational_ modes were introduced
-- Arturo adds the consideration that the value of _explicit_ mode is to **add** further details to the _standard_ and _organizational_ modes
+- Arturo considers that the value of _explicit_ mode is to **add** further details to the _standard_ and _organizational_ modes
   + useful to configure the interoperability tests
 
 Andrea highlights the recursive usage of the Profile object
