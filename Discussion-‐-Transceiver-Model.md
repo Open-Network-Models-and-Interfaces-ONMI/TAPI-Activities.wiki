@@ -201,3 +201,12 @@ Arturo, what about capabilities directly exposed by the equipment model?
   + hence should appear at least in the topology model
 
 Discussion to be continued.
+
+### [2024‐07‐23 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2024%E2%80%9007%E2%80%9023-TAPI-Meeting-Minutes)
+
+Andrea presents the slides updated according to the agreements of last week.
+- Gabriele points out that the _explicit_ mode is not useful to assess interoperability
+  + the complexity of the technology makes difficult/impossible a priori estimate of the interoperability
+    - all the parameters of the _explicit_ mode are optional, hence different vendors may publish different, not overlapping sets
+    - the right value combination is scarce and incomplete even in the CMIS model
+  + exactly for this reason the _standard_ and _organizational_ modes were introduced
