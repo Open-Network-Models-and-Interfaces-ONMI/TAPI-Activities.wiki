@@ -39,6 +39,11 @@
 
          A community question came in about entities created with OLP and regens - remains open
 
+* Discussion on Use Case 5b-2
+         
+         Why is there a switch controller on OTS Media?  It seems that OTSI layer is appropriate for this use case
+         It OTS media TC mandatory? 
+
 
  
  
