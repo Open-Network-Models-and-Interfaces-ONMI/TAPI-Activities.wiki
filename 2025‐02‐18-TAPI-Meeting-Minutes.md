@@ -5,7 +5,7 @@
 * Jonathan Sadler
 * Dacian Demeter
 * Kishore Kumar Kowthalam Gajula
-(possibly others participating as listeners)
+* (possibly others participating as listeners)
 
 ### Previous Actions
 * All: (ongoing) review current TAPI content on github and prepare suggestions for near term activities and next TAPI release
