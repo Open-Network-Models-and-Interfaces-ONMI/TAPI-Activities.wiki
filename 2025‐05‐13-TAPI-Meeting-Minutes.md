@@ -43,3 +43,8 @@
 * TIP feedback pending
 * operator feedback expected in about 2 weeks
 
+### New issue
+* 629 Simultaneous computation of multiple diverse connectivity-services
+* requested by Bell Canada
+* initial request for two diverse services to support out of domain 1+1 protection
+* should consider other patterns (see issue comments)
