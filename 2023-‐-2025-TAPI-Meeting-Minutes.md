@@ -2,6 +2,7 @@
 
 | Meeting Minutes| Notes         |
 | ------------- | ------------- |
+| [2025‐08‐26 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9008%E2%80%9026-TAPI-Meeting-Minutes )   |   |
 | [2025‐08‐19 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9008%E2%80%9019-TAPI-Meeting-Minutes )   |  Aug 05th/12th off for summer vacations |
 | [2025‐07‐29 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9007%E2%80%9029-TAPI-Meeting-Minutes )   |  July 22st off for iETF |
 | [2025‐07‐15 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9007%E2%80%9015-TAPI-Meeting-Minutes )   |   |
