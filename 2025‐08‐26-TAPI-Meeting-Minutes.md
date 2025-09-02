@@ -9,7 +9,7 @@
 * Telefonica (Via Ramon) reiterated that they feel its important to participate in TAPI
 * IETF CMIS Parameters (States and Capabilities) to be shared by Nigel after iETF draft has been produced (expected 1st half of September)
 * TAPI 2.7 Work items are in progress
-* Draft Streaming Test document created (URL TBD)
+* Draft ([Streaming Test document](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/onmi2025.ND.007_StreamingTestPlan-FirstDraft.docx)) created 
     * look to a walkthrough on an upcoming call
 * RIA should mention that it is agnostic from market segment (DCI, Metro, Long Haul, etc)
 * FlexO support
