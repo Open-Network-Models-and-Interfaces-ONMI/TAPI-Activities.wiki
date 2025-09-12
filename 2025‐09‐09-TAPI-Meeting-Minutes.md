@@ -21,7 +21,6 @@
 
 ### Pagination in TR547 (Rochan and Ramon)
 * Issue 651 - Roshan did a study of [draft‑ietf‑netconf‑list‑pagination](https://datatracker.ietf.org/doc/draft-ietf-netconf-list-pagination/) and [draft‑ietf‑netconf‑list‑pagination‑rc‑08](https://datatracker.ietf.org/doc/draft-ietf-netconf-list-pagination-rc/).
-
    * Captured some thoughts and ideas into [onmi2025.RJ.001_TAPI_pagination.pptx](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/onmi2025.RJ.001_TAPI_pagination.pptx)
 * Related use cases: 0a, 0b, 0c, 4b, 17a
 * device access-port uuids missing from mandatory list 
