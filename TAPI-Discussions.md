@@ -28,3 +28,5 @@
 [Discussion ‐ Use Case 11a ‐ Modification of service path ‐ Connection inclusion exclusion constraints](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Use-Case-11a-%E2%80%90-Modification-of-service-path-%E2%80%90-Connection-inclusion-exclusion-constraints)
 
 [Discussion ‐ Use Case UC 11b Modification of service nominal route ‐ Unidirectional switching of bidirectional service](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/Discussion-%E2%80%90-Use-Case-UC-11b-Modification-of-service-nominal-route-%E2%80%90-Unidirectional-switching-of-bidirectional-service)
+
+[Discussion - Paging for TAPI RESTCONF GET APIs](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025-Discussion-on-paging-for-TAPI-RESTCONF-GET-APIs)
