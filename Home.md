@@ -8,4 +8,4 @@ This wiki includes:
 
 * [The discussions of TAPI features](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/TAPI-Discussions)
 
-* [paging for TAPI RESTCONF GET APIs] (https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025-Discussion-on-paging-for-TAPI-RESTCONF-GET-APIs)
+* [paging for TAPI RESTCONF GET APIs](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025-Discussion-on-paging-for-TAPI-RESTCONF-GET-APIs)
