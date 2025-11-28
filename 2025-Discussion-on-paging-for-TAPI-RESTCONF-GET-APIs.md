@@ -27,3 +27,4 @@
    * Review the table in slide-10 against currently defined use-cases in TR547 and arrive at a list of URIs for paginated GETs.
      * Add this as a new table under "Table 8: Minimum subset required of TAPI RESTCONF Data API" in TR-547 and mark them as optional.
 
+Added an edited copy of TR547 document for review: [TR-547-TAPI Reference Implementation Agreement_v3.3-RJEdits.docx](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/raw/refs/heads/main/ContributionsForDiscussions/TR-547-TAPI%20Reference%20Implementation%20Agreement_v3.3-RJEdits.docx)
