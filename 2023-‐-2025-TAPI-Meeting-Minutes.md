@@ -2,6 +2,7 @@
 
 | Meeting Minutes| Notes         |
 | ------------- | ------------- |
+| [2025‐11‐25 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9011%E2%80%9025-TAPI-Meeting-Minutes )   |   |
 | [2025‐11‐18 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9011%E2%80%9018-TAPI-Meeting-Minutes )   |   |
 | [2025‐11‐11 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9011%E2%80%9011-TAPI-Meeting-Minutes )   |  Nov 4th cancelled - iETF |
 | [2025‐10‐28 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9010%E2%80%9028-TAPI-Meeting-Minutes )   |   |
