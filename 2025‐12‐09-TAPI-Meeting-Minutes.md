@@ -26,7 +26,9 @@
    * discussion did not resolve
    * Action Kishore: raise an issue to track 
 * priority attribute in resiliency constraint
-   * unresolved
+   * 0 = unspecified, 1 is highest priority, decreasing priority as number increases
+   * two set with the same number - not obvious what the behaviour should be
+   * Not resolved, needs follow-up
    * Action Kishore: raise an issue to track 
 
 ### Issues
