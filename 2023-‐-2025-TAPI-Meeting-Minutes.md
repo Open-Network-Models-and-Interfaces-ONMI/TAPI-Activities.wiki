@@ -2,6 +2,7 @@
 
 | Meeting Minutes| Notes         |
 | ------------- | ------------- |
+| [2026‐01‐20 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9001%E2%80%9020-TAPI-Meeting-Minutes )   |   |
 | [2026‐01‐06 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9001%E2%80%9006-TAPI-Meeting-Minutes )   |   |
 | [2025‐12‐16 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9012%E2%80%9016-TAPI-Meeting-Minutes )   |  Dec 23rd and 30th off for holidays |
 | [2025‐12‐09 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2025%E2%80%9012%E2%80%9009-TAPI-Meeting-Minutes )   |   |
