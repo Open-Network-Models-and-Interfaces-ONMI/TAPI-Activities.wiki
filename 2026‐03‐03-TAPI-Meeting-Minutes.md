@@ -24,11 +24,11 @@
 * Team noted that the TPAI 2.6 model is not correct and should be deprecated.
 * Action (for March 24th meeting): Roshan to prepare front end model proposal for discussion
  
-* DSR layer-protocol-qualifiers
-  * could be urgent as 800GE clients being deployed
-  * plan to address in 2.7, back prop to 2.1.5 and 2.5.2 
-  * also noted that OTUCn is not represented
-    * to prevent creating types for each rate, should add the following as is done for ODUCn:  otu-cn-csep-ttp-pac  | Includes number-of-odu-c
+### DSR layer-protocol-qualifiers
+* could be urgent as 800GE clients being deployed
+* plan to address in 2.7, back prop to 2.1.5 and 2.5.2 
+* also noted that OTUCn is not represented
+  * to prevent creating types for each rate, should add the following as is done for ODUCn:  otu-cn-csep-ttp-pac  | Includes number-of-odu-c
 
 ### Actions
 * Arturo to poll operators on 2.7 proposed content
