@@ -14,13 +14,13 @@
 * Control plane sketches to bee used as a basis for the TR-547 updates for TAPI 2.7 can be found at 
   * [TAPI-Activities/ContributionsForDiscussions/onmi2026.ND.003_AsonAstnControlPlaneRiaSketch.docx at main · Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/onmi2026.ND.003_AsonAstnControlPlaneRiaSketch.docx). 
  
-### Alarms on a SEP without a connections
+### Alarms on a CEP without a connections
 * Is that allowed? Does it make sense?
-* Often the SEP will not exist without the related connection
-* There can be meaningful alarms or meaningful conditions on an unterminated or unconnected SEP in some cases, such as for a loopback.
-* Should not have an alarm on a SEP without the SEP instantiated
-* Action: Kishore to create an issue to clarify SEP instantiation in TR.547, which is not clear about SEP creation without a connection
-  * Suggested text: "_If there is a situation where an unterminated, unconnected SEP can have associated with it, a meaningful alarm, then that SEP should be instantiated with no connection and no full termination, and the alarm should be reported. If there are no cases when there are alarms, PMs, etc of interest, then the SEP should not be created_"
+* Often the CEP will not exist without the related connection
+* There can be meaningful alarms or meaningful conditions on an unterminated or unconnected CEP in some cases, such as for a loopback.
+* Should not have an alarm on a CEP without the CEP instantiated
+* Action: Kishore to create an issue to clarify CEP instantiation in TR.547, which is not clear about CEP creation without a connection
+  * Suggested text: "_If there is a situation where an unterminated, unconnected CEP can have associated with it, a meaningful alarm, then that CEP should be instantiated with no connection and no full termination, and the alarm should be reported. If there are no cases when there are alarms, PMs, etc of interest, then the CEP should not be created_"
 
 ### ZR/ZR+ 
 * Links for material can be found in the publicly available slides that Nigel presented at IETF 125:
