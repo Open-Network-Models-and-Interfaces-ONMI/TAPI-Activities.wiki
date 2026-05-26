@@ -2,6 +2,7 @@
 
 | Meeting Minutes| Notes         |
 | ------------- | ------------- |
+| [2026‐05‐12 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9005%E2%80%9012-TAPI-Meeting-Minutes )   |  May 5th, 2026 meeting cancelled as Nigel and Brian at an internal conference |
 | [2026‐04‐28 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9004%E2%80%9028-TAPI-Meeting-Minutes )   |   |
 | [2026‐04‐21 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9004%E2%80%9021-TAPI-Meeting-Minutes )   |  April 14, 2026 meeting cancelled due ITU-T SG15, April 7th low attendance |
 | [2026‐03‐24 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9003%E2%80%9024-TAPI-Meeting-Minutes )   |  Mar 17, 2026 meeting cancelled due to attendee conflicts |
