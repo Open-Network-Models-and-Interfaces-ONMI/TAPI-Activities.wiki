@@ -62,6 +62,7 @@ Zoom recording: https://zoom.us/rec/share/ppdInti9rfIrxKC0OJEQpXIF8XseNTI4M5HZhp
 - Gabriele raised questions about capability discovery and operational modes across TAPI releases.
 - Nigel shared a capability specification document and advocated for maintaining capability information outside of device-specific models.
 - The topic was deferred for a future meeting due to its broader architectural impact.
+- Nigel provided a link: https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/blob/main/ContributionsForDiscussions/onmi2026.ND.005_TAPI-CapabilitySpecificationApplicationExplored.docx
  
 ## Decisions and Agreements
 - Use TR547 as the authoritative source for API operation definitions.
