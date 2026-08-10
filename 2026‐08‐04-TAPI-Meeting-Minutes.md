@@ -9,7 +9,7 @@ Unknown:
 Absent:
 * Brian Johnson
 
-Zoom recording:
+Zoom recording: https://zoom.us/rec/share/s5rkhtPeFGZYFVqqzLtAvuWZBqNagTosaztu3_wh5D5Kl4bRkz5xt0tBY6XrW4OZ._TrC_FzOOCBU_ax2 
 
 ## Overview
 The meeting focused on reviewing open OAM (Operations, Administration, and Maintenance) modeling issues, planning work for the upcoming 2.7 release, and discussing documentation and YANG/UML consistency concerns. Participants also briefly discussed scheduling and availability for follow-up sessions.
