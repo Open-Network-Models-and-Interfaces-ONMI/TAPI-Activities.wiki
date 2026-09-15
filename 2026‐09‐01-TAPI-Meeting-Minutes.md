@@ -9,7 +9,7 @@
 Regrets:
 * Roshan Joyce
 
-Zoom recording:
+Zoom recording: https://zoom.us/rec/share/LAXVC1P4-CSHL0GBGrIhOL9_1ylvH1lYoBkkO-A8r3WmHRE4zbyji70eLFUQhzcM.wG2hxDRNOWIRpcth
 
 ### Discussion Overview
 The meeting focused on reviewing open TAPI GitHub issues, TAPI 2.5/2.7 release planning, TAPI OAM maturity, YANG model consistency, PM/OAM modeling, and backward compatibility concerns.
