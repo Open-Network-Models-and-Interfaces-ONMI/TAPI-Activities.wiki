@@ -1,4 +1,4 @@
-### Attendees (minutes scribe was not in attendance so this list may be inaccurate)
+### Attendees
 * Nigel Davis
 * Gabriele Galimberti
 * Ken Cinque
