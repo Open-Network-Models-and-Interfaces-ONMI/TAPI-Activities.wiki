@@ -2,7 +2,8 @@
 
 | Meeting Minutes| Notes         |
 | ------------- | ------------- |
-| [2026‐-11-10 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9011%E2%80%9011-TAPI-Meeting-Minutes )   |   |
+| [2026‐11-24 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9011%E2%80%9024-TAPI-Meeting-Minutes )   |  Nov 17th, 2026 meeting cancelled due attendee availability |
+| [2026‐11-10 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9011%E2%80%9011-TAPI-Meeting-Minutes )   |   |
 | [2026‐11‐03 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9011%E2%80%9003-TAPI-Meeting-Minutes )   | Oct 27th, 2026 meeting cancelled due attendee availability  |
 | [2026‐10‐20 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9010%E2%80%9020-TAPI-Meeting-Minutes )   |   |
 | [2026‐10‐13 TAPI Meeting Minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Activities/wiki/2026%E2%80%9010%E2%80%9013-TAPI-Meeting-Minutes )   |   |
