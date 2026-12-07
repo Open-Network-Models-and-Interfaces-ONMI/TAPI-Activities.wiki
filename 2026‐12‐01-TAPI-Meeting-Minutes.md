@@ -69,3 +69,6 @@ https://zoom.us/rec/share/Xa58ekNfGt_74AbSsYJL5WxTW7GVBtbSo1YX4oKCdOEt-CRrveEy-6
 3. **Path preservation during restoration** may require additional modeling for multi-segment regenerated connections.
 4. **TAPI streaming** uses current-state retention and compaction to support efficient synchronization and recovery.
 5. Several documentation and modeling changes are progressing toward review, with outstanding work targeted for the next meeting.
+
+## Scheduling notes:
+* No call will be held on December 22nd and 29th due to holidays
